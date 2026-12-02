@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /preview-home
 Disallow: /_mantenimiento
+Disallow: /biblioteca
 
 Sitemap: https://manejandoelriesgo.es/sitemap.xml
