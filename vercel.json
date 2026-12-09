@@ -1,9 +1,30 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/brecha", "destination": "/procedimientos-que-funcionan", "permanent": false },
-    { "source": "/autocontrol", "destination": "/autocontrol-mandos", "permanent": false },
-    { "source": "/salud-mental", "destination": "/salud-mental-mandos", "permanent": false },
-    { "source": "/inteligencia-emocional", "destination": "/inteligencia-emocional-mandos", "permanent": false }
+    {
+      "source": "/brecha",
+      "destination": "/procedimientos-que-funcionan",
+      "permanent": false
+    },
+    {
+      "source": "/autocontrol",
+      "destination": "/autocontrol-mandos",
+      "permanent": false
+    },
+    {
+      "source": "/salud-mental",
+      "destination": "/salud-mental-mandos",
+      "permanent": false
+    },
+    {
+      "source": "/inteligencia-emocional",
+      "destination": "/inteligencia-emocional-mandos",
+      "permanent": false
+    },
+    {
+      "source": "/fuegos",
+      "destination": "/deja-de-apagar-fuegos",
+      "permanent": false
+    }
   ]
 }
