@@ -248,7 +248,7 @@ ml('account', '2365663');
 
     <div class="card" id="alta">
       <h3>Descarga el protocolo</h3>
-      <p>Déjame tu correo y te llega al instante el <strong>Protocolo de descarga operativa</strong>.</p>
+      <p>Déjame tu correo y descarga al momento el <strong>Protocolo de descarga operativa</strong>.</p>
       <div class="ml-embedded" data-form="ddb0J0"></div>
       <div class="priv">Sin coste y sin condiciones. Te puedes dar de baja cuando quieras. Al suscribirte aceptas la <a href="/privacidad">política de privacidad</a>.</div>
     </div>
@@ -259,7 +259,7 @@ ml('account', '2365663');
   <div class="wrap">
     <h2 class="cond">Puedes seguir tragando y amargándote por el trabajo, o puedes empezar a aplicar este protocolo y cambiar tu día a día</h2>
     <a class="btn" href="#alta">Descargar el protocolo</a>
-    <p class="sm">Gratis. Llega al momento. Te bajas cuando quieras.</p>
+    <p class="sm">Gratis. Lo descargas al momento. Te bajas cuando quieras.</p>
   </div>
 </section>
 
@@ -337,6 +337,24 @@ ml('account', '2365663');
   setTimeout(function(){clearInterval(t);pinta();},9000);
   document.addEventListener('DOMContentLoaded',pinta);
   new MutationObserver(pinta).observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>
+<script>
+/* Descarga directa: cambia el mensaje final del formulario por el botón al PDF */
+(function(){
+  function entrega(){
+    document.querySelectorAll('.card .ml-embedded button.primary').forEach(function(b){
+      if(b.textContent.trim()!=='Descargar el protocolo') b.textContent='Descargar el protocolo';
+    });
+    document.querySelectorAll('.card .ml-form-successContent').forEach(function(c){
+      if(c.dataset.entrega) return;
+      c.dataset.entrega='1';
+      c.innerHTML='<h4>Hecho</h4><p>Aquí tienes el protocolo. Descárgalo ahora, que luego se olvida.</p>'+
+        '<a class="btn" href="/protocolo.pdf" target="_blank" rel="noopener" style="display:block!important;background:#C8102E!important;color:#fff!important;font-family:\'Roboto Condensed\',sans-serif!important;font-weight:700!important;font-size:16px!important;letter-spacing:1.3px;text-transform:uppercase;text-align:center;text-decoration:none!important;padding:15px 18px;margin-top:14px">Descargar el protocolo</a>';
+    });
+  }
+  entrega();
+  new MutationObserver(entrega).observe(document.documentElement,{childList:true,subtree:true});
 })();
 </script>
 </body>
