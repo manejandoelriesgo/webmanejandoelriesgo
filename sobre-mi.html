@@ -330,6 +330,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-bet
 .gf .gfk{font-family:'Roboto Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;font-size:11.5px;color:rgba(250,248,244,.45);margin-bottom:6px}
 .gf a{color:rgba(250,248,244,.9);text-decoration:none;display:block;padding:2px 0}
 .gf a:hover{text-decoration:underline}
+
+nav .links a.rm,.gn .gl a.rm{display:inline;font-weight:700}
+@media(max-width:719px){nav .nom,.gn .gnom{font-size:12px;letter-spacing:.8px;line-height:1.1;max-width:92px}
+nav .links,.gn .gl{gap:12px}nav .links .btn.sm,.gn .gb{padding:9px 11px}}
+@media(max-width:359px){nav .nom,.gn .gnom{display:none}}
 </style>
 </head>
 <body>
@@ -344,7 +349,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-bet
       <a class="t" href="/formacion-liderazgo">Formación</a>
       <a class="t" href="/consultoria-liderazgo">Consultoría</a>
       <a class="t" href="/sobre-mi">Sobre mí</a>
-      <a class="t" href="/recursos-liderazgo">Recursos</a>
+      <a class="t rm" href="/recursos-liderazgo">Recursos</a>
       <a class="btn sm" href="/#contacto">Hablemos</a>
     </div>
   </div>

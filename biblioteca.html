@@ -113,6 +113,11 @@ footer a{color:var(--navy)}
 .catk{font-family:'Roboto Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:1.8px;font-size:12px;color:var(--red);margin-top:44px}
 .catsub{font-size:16px;color:var(--grey);margin-top:6px}
 .card .sirve{font-size:15px;font-weight:700;color:var(--navy);margin-bottom:8px;line-height:1.4}
+
+nav .links a.rm,.gn .gl a.rm{display:inline;font-weight:700}
+@media(max-width:719px){nav .nom,.gn .gnom{font-size:12px;letter-spacing:.8px;line-height:1.1;max-width:92px}
+nav .links,.gn .gl{gap:12px}nav .links .btn.sm,.gn .gb{padding:9px 11px}}
+@media(max-width:359px){nav .nom,.gn .gnom{display:none}}
 </style>
 </head>
 <body>
@@ -124,7 +129,7 @@ footer a{color:var(--navy)}
       <a class="t" href="/formacion-liderazgo">Formación</a>
       <a class="t" href="/consultoria-liderazgo">Consultoría</a>
       <a class="t" href="/sobre-mi">Sobre mí</a>
-      <a class="t" href="/recursos-liderazgo">Recursos</a>
+      <a class="t rm" href="/recursos-liderazgo">Recursos</a>
       <a class="gb" href="/#contacto">Hablemos</a>
     </div>
   </div>

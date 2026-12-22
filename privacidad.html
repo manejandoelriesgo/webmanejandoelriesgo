@@ -45,6 +45,11 @@ h1,h2{font-family:'Roboto Condensed','Arial Narrow',sans-serif;text-transform:up
 h1{font-size:clamp(32px,5vw,46px)}
 h2{font-size:21px}
 .wrap a{color:#C8102E}
+
+nav .links a.rm,.gn .gl a.rm{display:inline;font-weight:700}
+@media(max-width:719px){nav .nom,.gn .gnom{font-size:12px;letter-spacing:.8px;line-height:1.1;max-width:92px}
+nav .links,.gn .gl{gap:12px}nav .links .btn.sm,.gn .gb{padding:9px 11px}}
+@media(max-width:359px){nav .nom,.gn .gnom{display:none}}
 </style><link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
 </head><body>
 <div class="gn">
@@ -54,7 +59,7 @@ h2{font-size:21px}
       <a class="t" href="/formacion-liderazgo">Formación</a>
       <a class="t" href="/consultoria-liderazgo">Consultoría</a>
       <a class="t" href="/sobre-mi">Sobre mí</a>
-      <a class="t" href="/recursos-liderazgo">Recursos</a>
+      <a class="t rm" href="/recursos-liderazgo">Recursos</a>
       <a class="gb" href="/#contacto">Hablemos</a>
     </div>
   </div>

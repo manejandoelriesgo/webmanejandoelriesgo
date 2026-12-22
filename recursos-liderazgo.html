@@ -144,6 +144,25 @@ footer a{color:var(--navy)}
 .card .tema{font-family:'Roboto Condensed',sans-serif;font-weight:700;text-transform:uppercase;color:var(--red);font-size:30px;line-height:1;letter-spacing:.3px;margin-bottom:6px}
 .card .k{color:var(--grey)!important}
 .card{scroll-margin-top:80px}
+
+.dest{display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--navy);border-top:4px solid var(--red);color:#fff;text-decoration:none;padding:22px 24px;margin:22px 0 28px}
+.dest b{display:block;font-family:'Roboto Condensed',sans-serif;text-transform:uppercase;font-size:23px;line-height:1.1;margin-bottom:5px}
+.dest .ir{background:var(--red);color:#fff}
+.lista{border-top:2px solid var(--navy)}
+.fila{display:grid;grid-template-columns:250px 1fr auto;gap:22px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;scroll-margin-top:80px}
+.fila:hover{background:#fff}
+.tm{font-family:'Roboto Condensed',sans-serif;font-weight:700;text-transform:uppercase;color:var(--red);font-size:24px;line-height:1.05}
+.pr{font-size:17.5px;line-height:1.4;color:var(--navy);font-weight:700}
+.pr small{display:block;font-weight:400;font-size:14.5px;color:var(--grey);margin-top:3px}
+.ir{font-family:'Roboto Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:14px;padding:11px 16px;white-space:nowrap;border:2px solid var(--red);color:var(--red);text-align:center}
+.fila:hover .ir{background:var(--red);color:#fff}
+@media(max-width:719px){.dest{display:block}.dest .ir{display:block;margin-top:14px}
+.fila{grid-template-columns:1fr;gap:6px;padding:20px 0}.fila .ir{margin-top:8px}}
+
+nav .links a.rm,.gn .gl a.rm{display:inline;font-weight:700}
+@media(max-width:719px){nav .nom,.gn .gnom{font-size:12px;letter-spacing:.8px;line-height:1.1;max-width:92px}
+nav .links,.gn .gl{gap:12px}nav .links .btn.sm,.gn .gb{padding:9px 11px}}
+@media(max-width:359px){nav .nom,.gn .gnom{display:none}}
 </style>
 </head>
 <body>
@@ -155,7 +174,7 @@ footer a{color:var(--navy)}
       <a class="t" href="/formacion-liderazgo">Formación</a>
       <a class="t" href="/consultoria-liderazgo">Consultoría</a>
       <a class="t" href="/sobre-mi">Sobre mí</a>
-      <a class="t" href="/recursos-liderazgo">Recursos</a>
+      <a class="t rm" href="/recursos-liderazgo">Recursos</a>
       <a class="gb" href="/#contacto">Hablemos</a>
     </div>
   </div>
@@ -164,126 +183,69 @@ footer a{color:var(--navy)}
 <main class="wrap">
 
   <section class="hero">
-    <span class="chip">Gratis</span>
-    <h1 class="cond">Recursos gratuitos de liderazgo de equipos</h1>
-    <div class="sub">Para quien lleva un equipo y acaba haciendo el trabajo de todos</div>
+    <span class="chip">Recursos gratuitos de liderazgo</span>
+    <h1 class="cond">Detecta tu problema.<br>Descarga la herramienta.</h1>
     <div class="rule"></div>
-    <p class="lead">He desarrollado estas herramientas uniendo mi formación y más de quince años
-    dirigiendo equipos en entornos operativos, donde las decisiones tenían consecuencias.
-    <strong>Todas son gratis y todas se usan el lunes por la mañana</strong>, no dentro de seis meses.</p>
-    <p class="lead">No son liderazgo de manual. Cada una responde a algo que he tenido que resolver
-    con gente delante: una decisión que lleva tres días esperando a que la tomes tú, alguien bueno
-    a quien nadie se atreve a decirle lo que hace mal, un trabajo que acabas rehaciendo porque sale
-    antes que explicarlo.</p>
+    <p class="lead">Diez herramientas para dirigir equipos. <strong>Son gratuitas y se aplican desde el
+    primer día.</strong></p>
   </section>
 
-  <nav class="temas">
-    <a href="#diagnostico">Diagnóstico</a>
-    <a href="#cuello-de-botella">Cuello de botella</a>
-    <a href="#seguridad-psicologica">Seguridad psicológica</a>
-    <a href="#procedimientos">Procedimientos</a>
-    <a href="#autocontrol">Autocontrol</a>
-    <a href="#inteligencia-emocional">Inteligencia emocional</a>
-    <a href="#salud-mental">Salud mental</a>
-    <a href="#fatiga">Fatiga</a>
-    <a href="#carga-de-trabajo">Carga de trabajo</a>
-    <a href="#delegacion">Delegación</a>
-    <a href="#errores-de-mando">Errores de mando</a>
-  </nav>
+  <a class="dest" id="diagnostico" href="/test">
+    <span><b>¿No sabes por dónde empezar?</b>Haz el test. En 3 minutos sabes cómo diriges cuando aprieta la presión.</span>
+    <span class="ir">Hacer el test</span>
+  </a>
 
-  <h2 class="sec cond">La biblioteca</h2>
-  <div class="secline"></div>
-  <div class="cards">
-    <article class="card" id="diagnostico">
-      <div class="tema">Diagnóstico</div><div class="k">Test · 3 minutos</div>
-      <h3>Tu diagnóstico como líder</h3>
-      <div class="sirve">Sirve para saber hacia dónde te inclinas cuando aprieta la presión.</div>
-      <p>Seis situaciones reales y ocho decisiones. Al final sabes si dejas pasar demasiado, si controlas demasiado o si sostienes el estándar sin perder al equipo.</p>
-      <div class="para"><b>Para ti si</b> nunca te han dicho si lo estás haciendo bien o mal.</div>
-      <a class="btn" href="/test">Hacer el test</a>
-    </article>
-    <article class="card" id="cuello-de-botella">
-      <div class="tema">Cuello de botella</div><div class="k">Guía</div>
-      <h3>Deja de apagar fuegos</h3>
-      <div class="sirve">Sirve para que tu equipo funcione sin que estés en todo.</div>
-      <p>Cuatro hábitos: conversaciones breves con cada persona, delegar con criterio, sistemas en lugar de parches y revisar tu propio criterio. Con una checklist por hábito y ficha de bolsillo.</p>
-      <div class="para"><b>Para ti si</b> acabas la jornada con veinte urgencias resueltas y ninguna decisión importante tomada.</div>
-      <a class="btn" href="/deja-de-apagar-fuegos">Descargar la guía</a>
-    </article>
-
-    <article class="card" id="seguridad-psicologica">
-      <div class="tema">Seguridad psicológica</div><div class="k">Protocolo</div>
-      <h3>Seguridad psicológica</h3>
-      <div class="sirve">Sirve para que tu equipo te cuente los problemas antes de que estallen.</div>
-      <p>Las cinco conductas del mando que deciden si te enteras a tiempo o por el cliente. Con la matriz exigencia-seguridad y un chequeo para pasar al cerrar la semana.</p>
-      <div class="para"><b>Para ti si</b> los marrones te llegan tarde y por terceros.</div>
-      <a class="btn" href="/seguridad-psicologica">Descargar el protocolo</a>
-    </article>
-    <article class="card" id="procedimientos">
-      <div class="tema">Procedimientos</div><div class="k">Método</div>
-      <h3>Procedimientos que funcionan</h3>
-      <div class="sirve">Sirve para ajustar lo escrito a lo que tu equipo hace de verdad.</div>
-      <p>Tu equipo no trabaja exactamente como dice el procedimiento, y saberlo no arregla nada. Autodiagnóstico, cuatro preguntas, qué hacer con cada respuesta y hoja de registro.</p>
-      <div class="para"><b>Para ti si</b> los procedimientos dicen una cosa y tu equipo hace otra.</div>
-      <a class="btn" href="/procedimientos-que-funcionan">Descargar el método</a>
-    </article>
-    <article class="card" id="autocontrol">
-      <div class="tema">Autocontrol</div><div class="k">Guía</div>
-      <h3>Autocontrol para mandos</h3>
-      <div class="sirve">Sirve para no perder los papeles delante de tu equipo.</div>
-      <p>Tus detonantes, los tres primeros segundos, qué hacer cuando te traen una mala noticia, qué va delante y qué en privado, y cómo recuperar la autoridad si ya estallaste. Con ficha de bolsillo.</p>
-      <div class="para"><b>Para ti si</b> se te nota el enfado y luego el equipo se cierra.</div>
-      <a class="btn" href="/autocontrol-mandos">Descargar la guía</a>
-    </article>
-
-    <article class="card" id="inteligencia-emocional">
-      <div class="tema">Inteligencia emocional</div><div class="k">Guía</div>
-      <h3>Inteligencia emocional para mandos</h3>
-      <div class="sirve">Sirve para leer a tu equipo antes de que te lo tengan que decir.</div>
-      <p>Las señales que da tu gente antes de hablar, cómo preguntar sin interrogar, qué hacer cuando alguien explota o se viene abajo delante de ti, y cómo ajustar sin bajar el listón.</p>
-      <div class="para"><b>Para ti si</b> te enteras de cómo está tu gente cuando ya ha pedido la baja o el traslado.</div>
-      <a class="btn" href="/inteligencia-emocional-mandos">Descargar la guía</a>
-    </article>
-    <article class="card" id="salud-mental">
-      <div class="tema">Salud mental</div><div class="k">Guía</div>
-      <h3>Que el mando no te pase factura</h3>
-      <div class="sirve">Sirve para que lo que cargas en el trabajo no te lo cobres en casa.</div>
-      <p>Tabla de señales para saber cómo vas, cómo separar lo que decides tú de lo que no es tuyo, un cierre de cinco minutos para que el turno se quede en el turno y cuándo pedir ayuda. Con ficha de bolsillo.</p>
-      <div class="para"><b>Para ti si</b> el domingo por la tarde ya estás en el lunes.</div>
-      <a class="btn" href="/salud-mental-mandos">Descargar la guía</a>
-    </article>
-    <article class="card" id="fatiga">
-      <div class="tema">Fatiga</div><div class="k">Guía</div>
-      <h3>Fatiga en tu equipo</h3>
-      <div class="sirve">Sirve para detectar el cansancio de tu equipo antes de que cueste un error.</div>
-      <p>Tres números que sustituyen al «¿estás bien?», cómo hacer el cuadrante para prevenirla y tres comprobaciones para cuando hay que seguir con gente cansada. Con un caso real y ficha de bolsillo.</p>
-      <div class="para"><b>Para ti si</b> tu equipo trabaja a turnos o encadena jornadas largas.</div>
-      <a class="btn" href="/fatiga-equipo">Descargar la guía</a>
-    </article>
-    <article class="card" id="carga-de-trabajo">
-      <div class="tema">Carga de trabajo</div><div class="k">Protocolo</div>
-      <h3>Protocolo de descarga operativa</h3>
-      <div class="sirve">Sirve para no cargarte con lo que no te toca y proteger tu jornada, para que las decisiones importantes te pillen con la cabeza despejada.</div>
-      <p>Cinco situaciones en las que te cargas sin darte cuenta: sigues decidiendo con el criterio ya gastado, atiendes al que más insiste, contestas a todo al momento, te justificas en cada «no» y resuelves lo que no era tuyo. Con qué hacer en cada una y un chequeo de cinco preguntas para cerrar el día.</p>
-      <div class="para"><b>Para ti si</b> acabas el día reventado, con todo atendido y nada importante decidido.</div>
-      <a class="btn" href="/protocolo">Descargar el protocolo</a>
-    </article>
-    <article class="card" id="delegacion">
-      <div class="tema">Delegación</div><div class="k">Guía</div>
-      <h3>Delegar para desarrollar</h3>
-      <div class="sirve">Sirve para soltar trabajo sin acabar rehaciéndolo tú.</div>
-      <p>Delegar no es repartir tareas. Es decidir cuánta decisión le das a cada persona en cada trabajo. Aquí tienes los criterios para elegir ese nivel.</p>
-      <div class="para"><b>Para ti si</b> delegas y acabas corrigiendo el resultado.</div>
-      <a class="btn" href="/delegar-para-desarrollar">Descargar la guía</a>
-    </article>
-    <article class="card" id="errores-de-mando">
-      <div class="tema">Errores de mando</div><div class="k">Guía</div>
-      <h3>5 errores que debilitan tu liderazgo</h3>
-      <div class="sirve">Sirve para detectar los fallos que más autoridad le quitan a un mando.</div>
-      <p>Los cinco fallos que más he visto en mandos que acaban de llegar al puesto. Cada uno con cómo se nota, por qué se cae en él y qué hacer en su lugar.</p>
-      <div class="para"><b>Para ti si</b> te han ascendido y nadie te enseñó a mandar.</div>
-      <a class="btn" href="/guia">Descargar la guía</a>
-    </article>
+  <div class="lista">
+    <a class="fila" id="cuello-de-botella" href="/deja-de-apagar-fuegos">
+      <span class="tm">Cuello de botella</span>
+      <span class="pr">Todo pasa por ti y acabas el día resolviendo urgencias.<small>Guía · Deja de apagar fuegos</small></span>
+      <span class="ir">Descargar</span>
+    </a>
+    <a class="fila" id="delegacion" href="/delegar-para-desarrollar">
+      <span class="tm">Delegación</span>
+      <span class="pr">Delegas y acabas corrigiendo el resultado.<small>Guía · Delegar para desarrollar</small></span>
+      <span class="ir">Descargar</span>
+    </a>
+    <a class="fila" id="carga-de-trabajo" href="/protocolo">
+      <span class="tm">Carga de trabajo</span>
+      <span class="pr">Terminas la jornada agotado y sin haber decidido nada importante.<small>Protocolo · Protocolo de descarga operativa</small></span>
+      <span class="ir">Descargar</span>
+    </a>
+    <a class="fila" id="seguridad-psicologica" href="/seguridad-psicologica">
+      <span class="tm">Seguridad psicológica</span>
+      <span class="pr">Los problemas te llegan tarde y por terceros.<small>Protocolo · Seguridad psicológica</small></span>
+      <span class="ir">Descargar</span>
+    </a>
+    <a class="fila" id="autocontrol" href="/autocontrol-mandos">
+      <span class="tm">Autocontrol</span>
+      <span class="pr">Se te nota el enfado y el equipo se cierra.<small>Guía · Autocontrol para mandos</small></span>
+      <span class="ir">Descargar</span>
+    </a>
+    <a class="fila" id="inteligencia-emocional" href="/inteligencia-emocional-mandos">
+      <span class="tm">Inteligencia emocional</span>
+      <span class="pr">Te enteras de cómo está tu gente cuando ya ha pedido el traslado.<small>Guía · Inteligencia emocional para mandos</small></span>
+      <span class="ir">Descargar</span>
+    </a>
+    <a class="fila" id="fatiga" href="/fatiga-equipo">
+      <span class="tm">Fatiga</span>
+      <span class="pr">Tu equipo encadena turnos y todos dicen que están bien.<small>Guía · Fatiga en tu equipo</small></span>
+      <span class="ir">Descargar</span>
+    </a>
+    <a class="fila" id="salud-mental" href="/salud-mental-mandos">
+      <span class="tm">Salud mental</span>
+      <span class="pr">El domingo por la tarde ya estás pensando en el lunes.<small>Guía · Que el mando no te pase factura</small></span>
+      <span class="ir">Descargar</span>
+    </a>
+    <a class="fila" id="procedimientos" href="/procedimientos-que-funcionan">
+      <span class="tm">Procedimientos</span>
+      <span class="pr">El procedimiento dice una cosa y tu equipo hace otra.<small>Método · Procedimientos que funcionan</small></span>
+      <span class="ir">Descargar</span>
+    </a>
+    <a class="fila" id="errores-de-mando" href="/guia">
+      <span class="tm">Errores de mando</span>
+      <span class="pr">Te han ascendido y nadie te enseñó a dirigir.<small>Guía · 5 errores que debilitan tu liderazgo</small></span>
+      <span class="ir">Descargar</span>
+    </a>
   </div>
 
   <section class="bloque">

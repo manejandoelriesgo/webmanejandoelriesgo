@@ -331,6 +331,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-bet
 .cok{font-size:17px;line-height:1.5;color:#1A1A1A;padding:6px 0}
 .cok b{display:block;font-family:'Roboto Condensed',sans-serif;text-transform:uppercase;color:#14213D;font-size:24px;margin-bottom:6px}
 form{position:relative}
+
+nav .links a.rm,.gn .gl a.rm{display:inline;font-weight:700}
+@media(max-width:719px){nav .nom,.gn .gnom{font-size:12px;letter-spacing:.8px;line-height:1.1;max-width:92px}
+nav .links,.gn .gl{gap:12px}nav .links .btn.sm,.gn .gb{padding:9px 11px}}
+@media(max-width:359px){nav .nom,.gn .gnom{display:none}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://manejandoelriesgo.es/#ivan", "name": "Iván Mariscal", "jobTitle": "Formador y consultor en liderazgo operativo", "url": "https://manejandoelriesgo.es/sobre-mi", "image": "https://manejandoelriesgo.es/ivan-mariscal.jpg", "worksFor": {"@id": "https://manejandoelriesgo.es/#org"}}, {"@type": "ProfessionalService", "@id": "https://manejandoelriesgo.es/#org", "name": "Manejando el Riesgo", "url": "https://manejandoelriesgo.es/", "email": "info@manejandoelriesgo.es", "description": "Formación y consultoría en liderazgo operativo para quien dirige personas.", "areaServed": "ES", "founder": {"@id": "https://manejandoelriesgo.es/#ivan"}, "knowsAbout": ["Liderazgo operativo", "Delegación", "Feedback", "Seguridad psicológica", "Toma de decisiones bajo presión", "Mandos intermedios"]}]}</script>
 </head>
@@ -346,7 +351,7 @@ form{position:relative}
       <a class="t" href="/formacion-liderazgo">Formación</a>
       <a class="t" href="/consultoria-liderazgo">Consultoría</a>
       <a class="t" href="/sobre-mi">Sobre mí</a>
-      <a class="t" href="/recursos-liderazgo">Recursos</a>
+      <a class="t rm" href="/recursos-liderazgo">Recursos</a>
       <a class="btn sm" href="/#contacto">Hablemos</a>
     </div>
   </div>
@@ -425,6 +430,22 @@ form{position:relative}
         <p>Llegas a casa con el trabajo puesto. El móvil encima de la mesa en la cena. Vacaciones
         con llamadas.</p></div>
     </div>
+  </div>
+</section>
+
+<!-- RECURSOS -->
+<section id="recursos">
+  <div class="wrap">
+    <div class="k">Recursos gratuitos</div>
+    <h2 class="cond">Detecta tu problema.<br>Descarga la herramienta.</h2>
+    <div class="rg">
+      <a class="rr test" href="/test"><span><b>Test · Tu diagnóstico como líder</b><span>En 3 minutos sabes cómo diriges cuando aprieta la presión.</span></span><i>&rarr;</i></a>
+      <a class="rr" href="/deja-de-apagar-fuegos"><span><b>Cuello de botella</b><span>Todo pasa por ti y acabas el día resolviendo urgencias.</span></span><i>&rarr;</i></a>
+      <a class="rr" href="/delegar-para-desarrollar"><span><b>Delegación</b><span>Delegas y acabas corrigiendo el resultado.</span></span><i>&rarr;</i></a>
+      <a class="rr" href="/autocontrol-mandos"><span><b>Autocontrol</b><span>Se te nota el enfado y el equipo se cierra.</span></span><i>&rarr;</i></a>
+      <a class="rr" href="/fatiga-equipo"><span><b>Fatiga</b><span>Tu equipo encadena turnos y todos dicen que están bien.</span></span><i>&rarr;</i></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn" href="/recursos-liderazgo">Ver todos los recursos</a></p>
   </div>
 </section>
 
@@ -670,21 +691,6 @@ form{position:relative}
         decides si quieres trabajar conmigo, y yo te digo si puedo y quiero trabajar tu caso.</p></details>
       <details><summary>¿Y si prefiero empezar por mi cuenta?</summary>
         <p>Tienes el test y cinco herramientas gratuitas aquí abajo. Úsalas con tu equipo y decide.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- RECURSOS -->
-<section>
-  <div class="wrap">
-    <div class="k">Gratis</div>
-    <h2 class="cond">Empieza hoy por tu cuenta</h2>
-    <div class="rg">
-      <a class="rr test" href="/test"><span><b>Test · Tu diagnóstico como líder</b><span>Seis situaciones, tres minutos. ¿Aprietas, aflojas u ocupas tu sitio?</span></span><i>&rarr;</i></a>
-      <a class="rr" href="/delegar-para-desarrollar"><span><b>Delegar para desarrollar</b><span>Cuánta decisión das, a quién y en qué trabajo.</span></span><i>&rarr;</i></a>
-      <a class="rr" href="/seguridad-psicologica"><span><b>Protocolo de seguridad psicológica</b><span>Las cinco conductas que deciden si tu equipo te cuenta los problemas.</span></span><i>&rarr;</i></a>
-      <a class="rr" href="/guia"><span><b>5 errores que debilitan tu liderazgo</b><span>Cómo se notan, por qué caes en ellos y qué hacer en su lugar.</span></span><i>&rarr;</i></a>
-      <a class="rr" href="/protocolo"><span><b>Protocolo de descarga operativa</b><span>Para salir del trabajo y que la cabeza salga contigo.</span></span><i>&rarr;</i></a>
     </div>
   </div>
 </section>
