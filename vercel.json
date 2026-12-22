@@ -22,6 +22,11 @@
       "permanent": false
     },
     {
+      "source": "/fatiga",
+      "destination": "/fatiga-equipo",
+      "permanent": false
+    },
+    {
       "source": "/fuegos",
       "destination": "/deja-de-apagar-fuegos",
       "permanent": false
