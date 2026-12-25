@@ -234,6 +234,7 @@ footer a{color:var(--navy)}
 
 <script>
 const ML_ACCOUNT='2365663', ML_FORM='207860451834332843';
+const ALTA_ABIERTA=false; // poner en true cuando estén comprobados los grupos del formulario en MailerLite
 document.getElementById('send').onclick=async function(){
   const nm=document.getElementById('nm').value.trim();
   const em=document.getElementById('em').value.trim();
@@ -243,6 +244,7 @@ document.getElementById('send').onclick=async function(){
   if(!nm) return muestra('Escribe tu nombre.');
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) return muestra('Revisa el correo.');
   if(!ck) return muestra('Marca la casilla para poder apuntarte.');
+  if(!ALTA_ABIERTA) return muestra('El alta se abre en unos días. Si quieres que te avise, escribe a info@manejandoelriesgo.es.');
   err.classList.remove('on');
   this.disabled=true; this.textContent='Enviando…';
   const fd=new FormData();
