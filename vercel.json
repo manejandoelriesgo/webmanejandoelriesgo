@@ -30,6 +30,11 @@
       "source": "/fuegos",
       "destination": "/deja-de-apagar-fuegos",
       "permanent": false
+    },
+    {
+      "source": "/plantilla",
+      "destination": "/checklist-fin-de-ano",
+      "permanent": false
     }
   ]
 }
